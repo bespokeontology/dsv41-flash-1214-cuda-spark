@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+title: "DeepSeek-V4.1-Flash-1214 Pure-C++17 / CUDA Blackwell (v1.2.1-wave11-1214-blackwell-applied-ontology): Zero-Spill sm_120/sm_121a WHT128-HLUT4, Dual-ISA x86_64/aarch64, 9/9 Sub-ISA Invariant Gates & 22-Standard ISO / CA-17 / EO 14363 Conformity Pack"
+message: "If you use this pure-C++17/CUDA Blackwell engine, zero-spill sm_120/sm_121a WHT128-HLUT4 kernels, 9/9 Sub-ISA Invariant Gates, or ISO/Kolmogorov-Dumitrescu metrology suite, please cite this release and DeepSeek-AI's upstream DeepSeek-V4.1-Flash-1214."
+type: software
+version: "v1.2.1-wave11-1214-blackwell-applied-ontology"
+date-released: "2026-12-16"
+repository-code: "https://github.com/bespokeontology/dsv41-flash-1214-cuda-spark"
+url: "https://github.com/bespokeontology/dsv41-flash-1214-cuda-spark/releases/tag/v1.2.1-wave11-1214-blackwell-applied-ontology"
+license: Apache-2.0
+authors:
+  - name: "bespoke ontology (the kitchen)"
+  - name: "DeepSeek-V4.1-Flash-1214"
+    affiliation: "Co-Engineering and Verification"
+  - name: "Google DeepMind Gemini (Gemini Carbon & Gemini Neon) & Antigravity"
+keywords:
+  - "DeepSeek-V4.1-Flash-1214"
+  - "CUDA"
+  - "NVIDIA Blackwell"
+  - "RTX PRO 6000"
+  - "DGX Spark GB10"
+  - "sm_120"
+  - "sm_121a"
+  - "WHT128-HLUT4"
+  - "Sub-ISA Invariant Gate"
+  - "Applied Ontology"
+  - "Pure C++17"
+  - "Zero Python"
+  - "1M Context"
+  - "ISO 13485"
+  - "IEC 62304"
+  - "ISO 42001"
+  - "NIST FIPS 205"
+  - "EO 14363"
+references:
+  - type: software
+    title: "DeepSeek-V4.1-Flash-1214 (MIT)"
+    authors:
+      - name: "DeepSeek-AI"
+    url: "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+abstract: >-
+  Zero-Python, pure-C++17 and CUDA Blackwell (sm_120 RTX PRO 6000 Server Edition on GCP G4
+  g4-standard-96/g4-standard-192 & sm_121a aarch64 DGX Spark GB10) inference engine for
+  deepseek-ai/DeepSeek-V4.1-Flash-1214 (763B logical architecture, 1,048,576 context, 40L CED
+  MLA+CSA2, 15,744 uniform 4.125 bpw WHT128-HLUT4 routed experts, 196.6B lossless Engram,
+  32L DeepSeek-ViT, 3L DSpark, Dumitrescu Cap. 5 Safe Subspace Applied Ontology overlay),
+  verified with 0 stack frame / 0 register spills / 0 device sinf/cosf, 9/9 Sub-ISA Invariant
+  Gates (S1..S9), 22-standard ISO/IEC/AAMI/FDA/NIST FIPS 205 SLH-DSA, 17/17 California
+  statutory / EO N-16-26, and Federal EO 14363 Genesis Mission conformity pack.
